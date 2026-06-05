@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "VP453Q4938.com.derekcheng.derekcat"
+        ],
+        "paths": [
+          "*"
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "VP453Q4938.com.derekcheng.derekcat"
+    ]
+  }
+}
